@@ -9,6 +9,8 @@ Koleksi contoh animasi 3D yang bisa kamu ubah lewat kode. **Three.js** membentuk
 
 Klik gambar untuk melihat cuplikan asli dalam ukuran penuh.
 
+Perlu model sneakers atau jam tangan? [Bandingkan Free dan Pro](#free-vs-pro) atau [lihat demo Pro 15 detik](https://www.youtube.com/watch?v=4Nl6Mp5eVYY).
+
 ## Mau coba yang mana?
 
 | Contoh | Teknik yang dipelajari | Perintah ekspor |
@@ -74,20 +76,26 @@ Buka folder utama di editor yang mendukung agent. Berikan contoh instruksi di ba
 - Baca [skills/headphone-orbit/SKILL.md](skills/headphone-orbit/SKILL.md). Buat headphone navy dengan indikator kuning dan latar pasir. Render dan periksa kedua sisi.
 - Baca [skills/keycap-wave/SKILL.md](skills/keycap-wave/SKILL.md). Ganti nama tombol menjadi KLIK, pertahankan bunyi klik, lalu ekspor.
 
-## Kapan perlu Motion 3D Pro?
+## Free vs Pro
 
-Untuk satu video, cukup pilih model, ganti warna dan jalankan perintah render gratis. Kalau klien meminta versi Story, Feed dan layar lebar sekaligus, add-on Pro menyiapkan semuanya dari satu daftar pesanan.
+Mulai dengan tiga contoh gratis di repo ini. Kalau klien meminta video sneakers untuk Story, feed dan layar toko, kamu bisa menyiapkan ketiga ukuran di satu file `batch.json`, mengecek pratinjau PNG, lalu mengekspor MP4 secara berurutan.
 
-| Kebutuhan | Free | Pro • sedang diuji |
+| Fitur | Free · Rp0 | Motion 3D Pro · Rp39.000 |
 |---|---|---|
-| Model dan gerakan | Kamera, headphone dan keyboard | Tiga model yang sama |
-| Ubah merek | Edit setting.js | Isi nama, palet dan warna per pesanan |
-| Format bawaan | 9:16, 720 × 1280 | 9:16, 4:5, 1:1 dan 16:9 hingga 1920 piksel |
-| Periksa hasil | Studio untuk setiap contoh | PNG untuk setiap kombinasi pesanan |
-| Ekspor | Satu perintah per model | Daftar ekspor berurutan dengan catatan konfigurasi |
-| Panduan agent | Tiga skill animasi | Tambahan skill Production Batch |
+| Model | Kamera, headphone dan keyboard | 8 model, termasuk 3 model Free ditambah sneakers, jam tangan, smartphone, parfum dan mouse gaming |
+| Format bawaan | Vertikal 9:16 (720 × 1280) | Story 9:16, Feed 4:5, Square 1:1 dan Wide 16:9 |
+| Nama dan warna | Edit `setting.js` | Atur per pesanan dengan 8 palet atau warna sendiri |
+| Pratinjau | Remotion Studio per contoh | Studio dan PNG per kombinasi model dan ukuran |
+| Ekspor MP4 | Satu perintah per model | Beberapa pesanan berurutan dengan opsi mematikan audio |
+| Panduan AI agent | 3 skill animasi | 9 skill, termasuk Production Batch |
 
-Pro masih dalam pengujian. [Bagikan contoh kebutuhan produksi di GitHub Issues](https://github.com/zainalsalamun/naltech-motion-3d/issues/new?title=Motion%203D%20Pro). Cukup tulis model, rasio dan jumlah variasi yang kamu butuhkan. Hindari data klien karena diskusi bersifat publik.
+**Upgrade ke Naltech Motion 3D Pro · Rp39.000**
+
+[Beli di Lynk](https://lynk.id/zainalsalamun/4qe65o7pj90z) · [Beli di Clicky](https://clicky.id/zainalsalamun/naltech-motion-3d-pro-8-template-animasi-produk-skill-ai)
+
+Paket Pro berisi source code, audio, demo dan panduan untuk dijalankan sendiri di komputer. Siapkan Node.js 22 LTS, npm dan terminal. AI agent opsional. Jasa pembuatan video tidak termasuk.
+
+Lisensi Pro mengizinkan pembuatan video pribadi dan komersial, termasuk untuk klien. Kode sumber Pro dan modifikasinya tidak boleh dibagikan atau dijual ulang. Kode Free tetap berlisensi MIT. Ketentuan dependensi pihak ketiga tetap berlaku.
 
 ## Unduh gratis di Indonesia
 
@@ -100,7 +108,7 @@ Source kamera tersedia langsung di [folder contoh](examples/vintage-camera/). Se
 
 ### Ingin membuat video cerita?
 
-[Nalatoon 3D Scene Pack di Lynk](https://lynk.id/zainalsalamun/33epg9ypkp14) atau [Clicky](https://clicky.id/zainalsalamun/nalatoon-3d-scene-pack-20-adegan-animasi-siap-edit) berisi 20 adegan diorama untuk Nalatoon 3D Free. Pilih paket ini jika perlu karakter dan latar cerita. Untuk animasi produk di atas, semua bahan sudah ada di repo.
+[Nalatoon 3D Scene Pack di Lynk](https://lynk.id/zainalsalamun/33epg9ypkp14) atau [Clicky](https://clicky.id/zainalsalamun/nalatoon-3d-scene-pack-20-adegan-animasi-siap-edit) berisi 20 adegan diorama untuk Nalatoon 3D Free. Pilih paket ini jika perlu karakter dan latar cerita. Bahan untuk ketiga contoh animasi produk Free tersedia di repo ini.
 
 ## Menambahkan contoh
 

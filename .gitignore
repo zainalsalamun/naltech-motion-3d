@@ -1,0 +1,12 @@
+node_modules/
+out/
+.DS_Store
+*.log
+camera.wav
+
+!examples/vintage-camera/public/camera.wav
+
+.env*
+.vscode/
+.idea/
+__pycache__/

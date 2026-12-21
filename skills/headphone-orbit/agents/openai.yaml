@@ -1,0 +1,4 @@
+interface:
+  display_name: "Headphone Orbit"
+  short_description: "Atur orbit headphone, bantalan dan indikator ritme untuk video audio 3D."
+  default_prompt: "Gunakan $headphone-orbit. Buat headphone NAVY berwarna biru gelap dengan indikator kuning dan latar pasir."

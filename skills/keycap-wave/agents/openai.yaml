@@ -1,0 +1,4 @@
+interface:
+  display_name: "Keycap Wave"
+  short_description: "Animasikan gelombang tombol keyboard mekanik 3D dan sinkronkan bunyi klik."
+  default_prompt: "Gunakan $keycap-wave. Buat keyboard KLIK dengan tombol gading, aksen merah bata dan bodi gelap."

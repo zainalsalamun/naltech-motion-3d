@@ -10,3 +10,5 @@ camera.wav
 .vscode/
 .idea/
 __pycache__/
+
+/pro/

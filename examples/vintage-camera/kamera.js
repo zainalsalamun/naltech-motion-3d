@@ -1,6 +1,6 @@
 import * as T from 'three';
 import { RoundedBoxGeometry as Box } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
-import { setting } from './setting';
+import { setting as defaults } from './setting';
 const tau = Math.PI * 2,
   ink = 0x162229,
   silver = 0xcad5d3,
@@ -8,7 +8,7 @@ const tau = Math.PI * 2,
   red = 0xef4425,
   cream = 0xfff1c9,
   brass = 0xe39936;
-export function createStage() {
+export function createStage(options = {}) { const setting = {...defaults, ...options};
   const scene = new T.Scene(),
     camera = new T.PerspectiveCamera(31, 9 / 16, .1, 80);
   const group = p => {
@@ -151,7 +151,7 @@ export function createStage() {
     const focal = barrel.localToWorld(new T.Vector3(0, 0, last));
     root.position.sub(focal.multiplyScalar(.34 + .11 * reveal));
     root.position.y += .2 * Math.sin(a);
-    camera.position.set(0, 0, 18.25 + 3.2 * reveal - 2.88 * Math.sin(a * 2) ** 2);
+    camera.position.set(0, 0, 20.55 + 6.55 * reveal - .65 * Math.sin(a * 2) ** 2);
     camera.lookAt(0, 0, 0);
   }
   return {

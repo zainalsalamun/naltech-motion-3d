@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lens Explode"
+  short_description: "Ubah warna kamera NALA dan atur urutan lensa terurai untuk video produk 3D."
+  default_prompt: "Gunakan $lens-explode. Buat kamera burgundy berlatar krem dengan nama S O R E dan pertahankan sinkronisasi rana."
